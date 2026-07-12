@@ -37,6 +37,8 @@
 - **[dlss-updater](https://github.com/handsomefox/dlss-updater)** — safely swaps in official NVIDIA DLSS & Streamline DLLs.
 - **[gowarp](https://github.com/handsomefox/gowarp)** — generates and serves Cloudflare WARP+ keys.
 - **[gobittorrent](https://github.com/handsomefox/gobittorrent)** — a single-file BitTorrent client written from scratch in Go.
+- **[paired-ratings](https://github.com/handsomefox/paired-ratings)** — a couples app for rating TV shows and movies together.
+- **[spotify-remover](https://github.com/handsomefox/spotify-remover)** — bulk-clean your Spotify liked songs, artists, and playlists.
 
 ---
 
