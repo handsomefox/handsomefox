@@ -43,10 +43,5 @@
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=handsomefox&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" alt="Eduard's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=handsomefox&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Top languages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com/?user=handsomefox&hide_border=true&theme=tokyonight" alt="GitHub streak" />
 </p>
