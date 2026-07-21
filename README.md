@@ -39,6 +39,9 @@
 - **[gobittorrent](https://github.com/handsomefox/gobittorrent)** — a single-file BitTorrent client written from scratch in Go.
 - **[paired-ratings](https://github.com/handsomefox/paired-ratings)** — a couples app for rating TV shows and movies together.
 - **[spotify-remover](https://github.com/handsomefox/spotify-remover)** — bulk-clean your Spotify liked songs, artists, and playlists.
+- **[memedit](https://github.com/handsomefox/memedit)** — a tool inspired by how things like CheatEngine work to modify the in-game memory so that I don't have to grind games forever, written in Go.
+- **[eldenring-backuptool](https://github.com/handsomefox/eldenring-backuptool)** — a tool to counter cheaters you can encounter when playing Elden Ring that break your savegames, in Rust.
+- **[win-toolkit](https://github.com/handsomefox/win-toolkit)** — all-in-one toolkit that replaces the usual search for "my PC broke what do I run in terminal to fix" in Rust.
 
 ---
 
