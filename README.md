@@ -33,15 +33,24 @@
 
 ### 🚀 A few things I've built
 
-- **[win-cleaner](https://github.com/handsomefox/win-cleaner)** — a Windows cache cleaner in Rust that only ever deletes through the Recycle Bin.
-- **[dlss-updater](https://github.com/handsomefox/dlss-updater)** — safely swaps in official NVIDIA DLSS & Streamline DLLs.
+**Rust desktop apps**
+
+- [Tray Battery](https://github.com/handsomefox/tray-battery) reads wireless headset and mouse batteries directly from USB receivers and shows them in the Windows tray.
+- [osu!lazer Cleaner](https://github.com/handsomefox/osu-lazer-cleaner) frees space by removing beatmap extras, with an undo option if you miss them.
+- [Elden Ring Save Guard](https://github.com/handsomefox/eldenring-backuptool) keeps verified, versioned backups of Elden Ring saves.
+- [DLSS Updater](https://github.com/handsomefox/dlss-updater) swaps in official NVIDIA DLSS and Streamline DLLs.
+- [Windows Cleaner](https://github.com/handsomefox/win-cleaner) clears caches through the Recycle Bin.
+- [Windows Toolkit](https://github.com/handsomefox/win-toolkit) brings Windows diagnostics and repair commands together and shows what each command will do before it runs.
+
+I share the updater and Windows integration code in [app-internals](https://github.com/handsomefox/app-internals). [app-workflows](https://github.com/handsomefox/app-workflows) runs the checks, packages releases and publishes build attestations.
+
+**Go and other projects**
+
 - **[gowarp](https://github.com/handsomefox/gowarp)** — generates and serves Cloudflare WARP+ keys.
 - **[gobittorrent](https://github.com/handsomefox/gobittorrent)** — a single-file BitTorrent client written from scratch in Go.
 - **[paired-ratings](https://github.com/handsomefox/paired-ratings)** — a couples app for rating TV shows and movies together.
 - **[spotify-remover](https://github.com/handsomefox/spotify-remover)** — bulk-clean your Spotify liked songs, artists, and playlists.
 - **[memedit](https://github.com/handsomefox/memedit)** — a tool inspired by how things like CheatEngine work to modify the in-game memory so that I don't have to grind games forever, written in Go.
-- **[eldenring-backuptool](https://github.com/handsomefox/eldenring-backuptool)** — a tool to counter cheaters you can encounter when playing Elden Ring that break your savegames, in Rust.
-- **[win-toolkit](https://github.com/handsomefox/win-toolkit)** — all-in-one toolkit that replaces the usual search for "my PC broke what do I run in terminal to fix" in Rust.
 
 ---
 
