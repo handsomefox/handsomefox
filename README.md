@@ -17,10 +17,10 @@
 
 **Daily driver**<br>
 ![Go](https://img.shields.io/badge/Go-1F1F28?style=flat-square&logo=go&logoColor=7FB4CA)
-![gRPC](https://img.shields.io/badge/gRPC-1F1F28?style=flat-square)
+![gRPC](assets/badges/grpc.svg)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1F1F28?style=flat-square&logo=postgresql&logoColor=7E9CD8)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-1F1F28?style=flat-square&logo=apachekafka&logoColor=DCD7BA)
-![AWS](https://img.shields.io/badge/AWS-1F1F28?style=flat-square)
+![AWS](assets/badges/aws.svg)
 ![Docker](https://img.shields.io/badge/Docker-1F1F28?style=flat-square&logo=docker&logoColor=7FB4CA)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-1F1F28?style=flat-square&logo=kubernetes&logoColor=7E9CD8)
 
