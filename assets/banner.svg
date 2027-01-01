@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 200" width="1200" height="200">
+  <style>
+    .w { animation: drift var(--t) linear infinite; }
+    @keyframes drift { to { transform: translateX(var(--d)); } }
+    @media (prefers-reduced-motion: reduce) { .w { animation: none; } }
+  </style>
+  <clipPath id="c"><rect width="1200" height="200" rx="10"/></clipPath>
+  <g clip-path="url(#c)">
+  <rect width="1200" height="200" fill="#1F1F28"/>
+  <circle cx="930" cy="92" r="46" fill="#E6C384"/>
+  <g class="w" style="--d:600px;--t:90s">
+    <path fill="#2A2A37" d="M-600 112q150 -46 300 0t300 0t300 0t300 0t300 0t300 0t300 0t300 0t300 0t300 0V240H-600Z"/>
+  </g>
+  <g class="w" style="--d:480px;--t:70s">
+    <path fill="#223249" d="M-480 130q120 -44 240 0t240 0t240 0t240 0t240 0t240 0t240 0t240 0t240 0t240 0V240H-480Z"/>
+    <path fill="none" stroke="#2D4F67" stroke-width="2" d="M-480 130q120 -44 240 0t240 0t240 0t240 0t240 0t240 0t240 0t240 0t240 0t240 0"/>
+  </g>
+  <g class="w" style="--d:400px;--t:54s">
+    <path fill="#2D4F67" d="M-400 150q100 -40 200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0V240H-400Z"/>
+    <path fill="none" stroke="#7E9CD8" stroke-width="2" d="M-400 150q100 -40 200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0t200 0"/>
+  </g>
+  <g class="w" style="--d:300px;--t:40s">
+    <path fill="#16161D" d="M-300 174q75 -30 150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0V240H-300Z"/>
+    <path fill="none" stroke="#54546D" stroke-width="2" d="M-300 174q75 -30 150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0t150 0"/>
+  </g>
+  </g>
+</svg>
